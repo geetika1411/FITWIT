@@ -15,7 +15,7 @@ function AddMeal() {
 
     try {
       await axios.post(
-        "http://localhost:5000/api/auth/meal",
+        "https://fitwit-k3of.onrender.com/api/auth/meal",
         {
           email,
           foodName,

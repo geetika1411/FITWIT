@@ -17,7 +17,7 @@ function Dashboard() {
   }
 
   axios
-    .post("http://localhost:5000/api/auth/dashboard", {
+    .post("https://fitwit-k3of.onrender.com/api/auth/dashboard", {
       email,
     })
     .then((res) => {
@@ -28,7 +28,7 @@ function Dashboard() {
     });
 
   axios
-    .post("http://localhost:5000/api/auth/food", {
+    .post("https://fitwit-k3of.onrender.com/api/auth/food", {
       email,
     })
     .then((res) => {

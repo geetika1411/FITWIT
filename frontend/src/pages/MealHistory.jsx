@@ -6,7 +6,7 @@ function MealHistory() {
 const handleDelete = async (id) => {
   try {
     await axios.delete(
-      `http://localhost:5000/api/auth/meal/${id}`
+      `https://fitwit-k3of.onrender.com/api/auth/meal/${id}`
     );
 
     setMeals(
@@ -26,7 +26,7 @@ const handleDelete = async (id) => {
 
     axios
       .post(
-        "http://localhost:5000/api/auth/meals",
+        "https://fitwit-k3of.onrender.com/api/auth/meals",
         { email }
       )
       .then((res) => {
