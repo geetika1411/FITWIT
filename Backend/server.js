@@ -6,7 +6,7 @@ const authRoutes = require("./routes/authroutes");
 const connectDB = require("./config/db");
 
 dotenv.config();
-console.log("MONGO_URI =", process.env.MONGO_URI);
+//console.log("MONGO_URI =", process.env.MONGO_URI);
 connectDB();
 
 const app = express();
