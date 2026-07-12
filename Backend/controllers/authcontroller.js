@@ -1,4 +1,4 @@
-const User = require("../models/User");
+const User = require("../models/user");
 const bcrypt = require("bcryptjs");
 const Meal = require("../models/Meal");
 const registerUser = async (req, res) => {
